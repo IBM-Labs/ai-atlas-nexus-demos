@@ -195,7 +195,7 @@ pydantic-settings==2.14.2
 pydantic_core==2.41.5
 pydeck==0.9.1
 pyfiglet==1.0.4
-Pygments==2.19.2
+Pygments==2.20.0
 PyJSG==0.11.10
 PyJWT==2.15.0
 pymdown-extensions==11.0.1
