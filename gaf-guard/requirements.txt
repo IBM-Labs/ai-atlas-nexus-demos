@@ -116,7 +116,7 @@ jsonschema_rs==0.29.1
 jupyter_client==8.8.0
 jupyter_core==5.9.1
 kiwisolver==1.4.9
-langgraph==1.0.7
+langgraph==1.0.10rc1
 langgraph-api==0.15.0
 langgraph-checkpoint==4.1.1
 langgraph-cli==0.4.12
