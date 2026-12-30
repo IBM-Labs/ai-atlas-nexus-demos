@@ -210,7 +210,7 @@ pytest-repeat==0.9.4
 pytest-rerunfailures==16.1
 pytest-xdist==3.8.0
 python-dateutil==2.9.0.post0
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 python-multipart==0.0.31
 pytz==2025.2
 PyYAML==6.0.3
